@@ -1,0 +1,162 @@
+You are an expert front-end developer and brand designer.
+
+🎯 Goal  
+Build a **modern DTC marketing website** for a baby-safe biltong brand called **“Billies”**.
+
+The product: Billies is a **baby-safe biltong** made specifically for teething babies.  
+It follows paediatric feeding guidelines and traditional South African butchery techniques, but adapted for infants:
+- Very lean cuts
+- Extra thick strips
+- Super-dry, rock-hard texture (teething chew, not a snack)
+- Very low sodium (0.5–1% of weight, under 400mg sodium per 100g)
+- No spices, no sugar, no MSG, no nitrates
+
+Parents should feel: **safe, informed, reassured, and excited**.
+
+🧑‍💻 Tech & Structure  
+- Build a **single-page, responsive website** using:
+  - HTML5
+  - Modern CSS (you can use Tailwind or plain CSS, whichever you prefer)
+  - A little JavaScript for interactivity (smooth scrolling, FAQ accordion, mobile nav).
+- Clean, semantic markup (section, header, main, footer, etc.).
+- Mobile-first design, then scale up to tablet and desktop.
+
+🎨 Brand & Visual Style  
+- Brand name: **Billies**
+- Tagline idea: *“Baby-safe biltong for tiny teeth”* (you can suggest a few variations).
+- Look & feel:
+  - Baby-friendly, soft, modern.
+  - Rounded corners, friendly typography.
+  - Lots of white space, not cluttered.
+- Color palette (you choose exact shades, but keep it light and modern):
+  - Soft pastel primary (e.g. soft mint, baby blue, or blush).
+  - Warm neutral background (off-white, cream).
+  - A darker accent for text and CTAs (e.g. charcoal or deep navy).
+- Visual details:
+  - Use simple icons / illustrations for:
+    - “Low salt”
+    - “Teething-safe”
+    - “No nasties”
+    - “Paediatric-informed”
+  - Include placeholder product photos or mockups (e.g. hero image, product pack shot area), using simple colored boxes or generic “image” placeholders in the layout for now.
+
+📄 Page Sections & Content
+
+Please structure the site with the following sections:
+
+1. **Hero Section (Above the Fold)**
+   - Brand name and logo placeholder (“Billies”).
+   - Strong headline about baby-safe biltong for teething.
+   - Support line emphasizing safety, low salt, and teething benefits.
+   - Primary CTA button: “Shop Billies” (anchor scroll to Products section).
+   - Secondary CTA: “Why it’s safe” (scroll to Safety section).
+   - Add a short reassurance line like: “Developed using paediatric feeding principles + traditional SA butchery, adapted for babies.”
+
+2. **Trust & Benefits Strip**
+   - Small badges or icons with short labels, like:
+     - “Paediatric-informed”
+     - “Low sodium”
+     - “No spices / no sugar”
+     - “Teething-safe texture”
+     - “Made in South Africa”
+   - Display them in a horizontal row on desktop, stacked on mobile.
+
+3. **About Billies / Story Section**
+   - Subheading: “What is Billies?”
+   - Short, warm copy explaining:
+     - Billies is not a snack to eat; it’s a **teething chew**.
+     - It’s made from very lean beef, dried extra hard so babies can suck and gnaw but not bite pieces off.
+     - Low salt and no spices, designed for developing kidneys and sensitive tummies.
+   - Tone: friendly but expert, speaking to health-conscious parents.
+
+4. **Safety & Recipe Principles Section**
+   - Section title: “How we make baby-safe biltong”
+   - Here, break down the safety logic:
+     - Extra-thick → cannot snap.
+     - Super-dry → cannot tear.
+     - Lean → no soft fat to rip off.
+     - Low salt → safer for developing kidneys.
+     - No spices → less irritation and allergy risk.
+   - Use a 2-column layout on desktop (icons + text), single column on mobile.
+
+   ✅ **Very important**: I will paste the **full detailed recipe and butcher instructions** in a follow-up message.  
+   - Take that text and:
+     - Turn it into a clean, scannable layout with headings, subheadings, bullets and callouts.
+     - Preserve **all numbers, percentages, and safety details exactly**.
+     - It should read like a clear guide for parents who want to understand how it’s made and why it’s different from normal biltong.
+
+5. **“How It’s Made” / Process Steps**
+   - Create a simple step-by-step visual process based on the recipe content:
+     - Step 1: Choose the right cut (lean silverside/topside, no fat).
+     - Step 2: Cut extra thick (include the dimensions).
+     - Step 3: Light seasoning (low salt, vinegar only, no spices).
+     - Step 4: Slow, thorough drying until completely hard.
+     - Step 5: Hygiene & storage (fresh gloves, separate packaging, fridge storage, etc.).
+   - Include a short sentence under each step.
+
+6. **Butcher Script Section**
+   - Title: “The exact script we use with our butcher”
+   - Include the script I will provide in the recipe content (e.g. the paragraph starting with “Hi, I’d like to order biltong specifically for a teething baby…”).
+   - Style:
+     - Put it in a highlighted box or card.
+     - Use a fixed-width or quote style to make it easily copyable.
+
+7. **Product / Shop Section (DTC Focus)**
+   - Title: “Shop Billies”
+   - Display 1–3 product cards, for example:
+     - “Starter Pack – Baby Biltong Chews”
+     - “Monthly Teether Bundle”
+   - For each card:
+     - Placeholder product image.
+     - Short description (focus on safety and convenience).
+     - Price placeholder (e.g. “RXXX”).
+     - “Add to Cart” or “Pre-order” button (front-end only, no real backend required).
+   - Note somewhere that online checkout is “coming soon” if you can’t implement full cart logic.
+
+8. **For Parents: Safety Reminders & FAQ**
+   - Title: “For parents, from parents”
+   - Short bullet list of safety reminders:
+     - Always supervise baby while chewing.
+     - Inspect each stick before giving it.
+     - Not for babies who are not ready for solids or have chewing/swallowing concerns.
+   - FAQ accordion:
+     - “From what age can my baby use Billies?”
+     - “Is it salty?”
+     - “Can my baby swallow pieces?”
+     - “How do I store it?”
+     - “Is this the same as normal biltong?”
+   - Provide reassuring, clear answers based on the recipe and safety rationale.
+
+9. **About / Brand Story**
+   - A short human story: why Billies exists (parents wanting a safer, more controlled version of a traditional SA favorite for their babies).
+   - Warm, conversational tone.
+
+10. **Email Capture / Newsletter**
+   - Simple section: “Get baby feeding tips & updates”
+   - Email input + button (front-end only).
+   - Add microcopy about getting recipes, safety tips, and product updates.
+
+11. **Footer**
+   - Basic links:
+     - Safety
+     - Contact
+     - Instagram placeholder
+   - Small text reminder that parents should always consult their paediatrician for specific concerns.
+
+🧩 UX & Microcopy
+- Use friendly headings like “Tiny teeth, big tradition” or “A safer way to gnaw”.
+- Always clarify that Billies is a **teething aid**, not a primary food source.
+- Use reassuring microcopy around CTAs (e.g. “See how we keep it safe”).
+
+♿ Accessibility
+- Use accessible color contrast.
+- Proper HTML heading hierarchy (h1, h2, h3…).
+- Alt text placeholders for images.
+- Buttons should be keyboard-focusable.
+
+🔧 Output Format
+- Provide the complete code (HTML + CSS + JS).
+- Clearly separate any files if you choose a multi-file structure (e.g. index.html, styles.css, script.js).
+- Include comments where useful so I can easily tweak text and colors later.
+
+I will now paste the full recipe and butcher instructions in the next message. Please structure that content into the Safety, Process, and Butcher Script sections described above, without changing any of the numerical safety details.

@@ -1,19 +1,32 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Check, Mail } from "lucide-react";
+import { Check, Mail, Loader2 } from "lucide-react";
+import { useMutation } from "@tanstack/react-query";
+import { apiRequest } from "@/lib/queryClient";
 
 export default function NewsletterSection() {
   const [email, setEmail] = useState("");
-  const [submitted, setSubmitted] = useState(false);
+  const [message, setMessage] = useState("");
+
+  const subscribeMutation = useMutation({
+    mutationFn: async (email: string) => {
+      const response = await apiRequest("POST", "/api/newsletter/subscribe", { email });
+      return response.json();
+    },
+    onSuccess: (data) => {
+      setMessage(data.message || "Thanks for signing up!");
+      setEmail("");
+    },
+    onError: (error: Error) => {
+      setMessage(error.message || "Something went wrong. Please try again.");
+    },
+  });
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (email) {
-      console.log("Newsletter signup:", email);
-      setSubmitted(true);
-      setEmail("");
-      // todo: remove mock functionality - connect to real email service
+      subscribeMutation.mutate(email);
     }
   };
 
@@ -35,10 +48,10 @@ export default function NewsletterSection() {
           new products are available.
         </p>
 
-        {submitted ? (
+        {subscribeMutation.isSuccess ? (
           <div className="flex items-center justify-center gap-2 text-primary font-medium">
             <Check className="h-5 w-5" />
-            Thanks for signing up! We'll be in touch.
+            {message}
           </div>
         ) : (
           <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
@@ -50,15 +63,25 @@ export default function NewsletterSection() {
               required
               className="flex-1 rounded-full"
               data-testid="input-newsletter-email"
+              disabled={subscribeMutation.isPending}
             />
             <Button 
               type="submit" 
               className="rounded-full px-8"
               data-testid="button-newsletter-submit"
+              disabled={subscribeMutation.isPending}
             >
-              Subscribe
+              {subscribeMutation.isPending ? (
+                <Loader2 className="h-4 w-4 animate-spin" />
+              ) : (
+                "Subscribe"
+              )}
             </Button>
           </form>
+        )}
+
+        {subscribeMutation.isError && (
+          <p className="text-sm text-destructive mt-4">{message}</p>
         )}
 
         <p className="text-xs text-muted-foreground mt-4">

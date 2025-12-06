@@ -14,8 +14,8 @@ const safetyPrinciples = [
   },
   {
     icon: Beef,
-    title: "Very lean meat",
-    description: "Only silverside or topside cuts with all visible fat trimmed. No soft fat that could potentially tear off during chewing.",
+    title: "Grass-fed, pasture-raised beef",
+    description: "Ethically sourced from Frankie Fenner Meat Merchants - whole-beast butchers using only the leanest cuts with all visible fat trimmed.",
   },
   {
     icon: AlertCircle,
@@ -38,8 +38,7 @@ export default function SafetySection() {
             How we make baby-safe biltong
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Every step of our process is designed with your baby's safety in mind. 
-            Here's why Billies is different from regular biltong.
+            Crafted by Cape Town's ethical butchers using grass-fed beef and paediatric feeding principles.
           </p>
         </div>
 

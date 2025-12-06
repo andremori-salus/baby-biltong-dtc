@@ -18,9 +18,9 @@ export default function AboutSection() {
               </p>
               
               <p>
-                Made from very lean beef, dried extra hard so babies can suck and gnaw safely 
-                without biting pieces off. The rock-hard texture provides soothing relief for 
-                teething gums while introducing babies to real food textures.
+                Made in collaboration with <strong className="text-foreground">Frankie Fenner Meat Merchants</strong>, 
+                Cape Town's ethical butchery, using only grass-fed, pasture-raised beef. The meat is dried 
+                extra hard so babies can suck and gnaw safely without biting pieces off.
               </p>
               
               <p>

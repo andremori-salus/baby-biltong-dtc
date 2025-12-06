@@ -25,6 +25,10 @@ export default function HeroSection() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="text-center lg:text-left">
+            <p className="text-sm font-medium text-primary mb-4">
+              In partnership with Frankie Fenner Meat Merchants
+            </p>
+            
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight mb-6">
               <span className="text-foreground">Baby-safe biltong</span>
               <br />
@@ -32,12 +36,12 @@ export default function HeroSection() {
             </h1>
             
             <p className="text-lg sm:text-xl text-muted-foreground mb-4 max-w-xl mx-auto lg:mx-0">
-              A teething chew made from traditional South African butchery, 
-              adapted for babies. Low salt, no spices, extra-thick and rock-hard for safe gnawing.
+              A teething chew made from grass-fed, pasture-raised beef. 
+              Low salt, no spices, extra-thick and rock-hard for safe gnawing.
             </p>
             
             <p className="text-sm text-muted-foreground mb-8 max-w-xl mx-auto lg:mx-0">
-              Developed using paediatric feeding principles + traditional SA butchery, adapted for babies.
+              Ethically sourced from Cape Town's finest butchery. Developed using paediatric feeding principles.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">

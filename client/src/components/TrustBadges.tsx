@@ -1,9 +1,13 @@
-import { Baby, Droplets, Leaf, Shield, MapPin } from "lucide-react";
+import { Baby, Droplets, Leaf, Shield, Beef } from "lucide-react";
 
 const badges = [
   {
     icon: Shield,
     label: "Paediatric-informed",
+  },
+  {
+    icon: Beef,
+    label: "Grass-fed & pasture-raised",
   },
   {
     icon: Droplets,
@@ -16,10 +20,6 @@ const badges = [
   {
     icon: Baby,
     label: "Teething-safe texture",
-  },
-  {
-    icon: MapPin,
-    label: "Made in South Africa",
   },
 ];
 

@@ -4,7 +4,6 @@ import TrustBadges from "@/components/TrustBadges";
 import AboutSection from "@/components/AboutSection";
 import SafetySection from "@/components/SafetySection";
 import ProcessSection from "@/components/ProcessSection";
-import ButcherScript from "@/components/ButcherScript";
 import ShopSection from "@/components/ShopSection";
 import FAQSection from "@/components/FAQSection";
 import BrandStory from "@/components/BrandStory";
@@ -21,7 +20,6 @@ export default function Home() {
         <AboutSection />
         <SafetySection />
         <ProcessSection />
-        <ButcherScript />
         <ShopSection />
         <FAQSection />
         <BrandStory />

@@ -30,7 +30,7 @@ export default function Footer() {
               }}
               data-testid="link-footer-home"
             >
-              Billies
+              baby-biltong-R-Us
             </a>
             <p className="text-sm text-muted-foreground">
               Baby-safe biltong for tiny teeth.<br />
@@ -69,19 +69,19 @@ export default function Footer() {
               <SiInstagram className="h-4 w-4" />
             </Button>
             <p className="text-sm text-muted-foreground mt-4">
-              Contact: hello@billies.co.za
+              Contact: hello@baby-biltong-r-us.co.za
             </p>
           </div>
         </div>
 
         <div className="border-t border-border mt-8 pt-8 text-center">
           <p className="text-xs text-muted-foreground max-w-2xl mx-auto">
-            Billies is a teething aid and not a primary food source. Always consult your paediatrician 
+            baby-biltong-R-Us is a teething aid and not a primary food source. Always consult your paediatrician 
             before introducing any new foods or teething aids to your baby. Always supervise your baby 
             while using any teething product.
           </p>
           <p className="text-xs text-muted-foreground mt-4">
-            &copy; {new Date().getFullYear()} Billies. All rights reserved.
+            &copy; {new Date().getFullYear()} baby-biltong-R-Us. All rights reserved.
           </p>
         </div>
       </div>

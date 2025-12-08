@@ -34,7 +34,7 @@ export default function Header() {
               window.scrollTo({ top: 0, behavior: "smooth" });
             }}
           >
-            Billies
+            baby-biltong-R-Us
           </a>
 
           <div className="hidden md:flex items-center gap-1 flex-wrap">
@@ -57,7 +57,7 @@ export default function Header() {
               className="hidden sm:inline-flex rounded-full"
               data-testid="button-shop-header"
             >
-              Shop Billies
+              Shop Now
             </Button>
             <Button
               variant="ghost"
@@ -91,7 +91,7 @@ export default function Header() {
                 className="mt-2 rounded-full"
                 data-testid="button-shop-mobile"
               >
-                Shop Billies
+                Shop Now
               </Button>
             </div>
           </div>

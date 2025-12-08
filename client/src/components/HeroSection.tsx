@@ -51,7 +51,7 @@ export default function HeroSection() {
                 onClick={() => scrollToSection("#shop")}
                 data-testid="button-shop-hero"
               >
-                Shop Billies
+                Shop Now
               </Button>
               <Button
                 variant="outline"
@@ -69,7 +69,7 @@ export default function HeroSection() {
             <div className="aspect-square max-w-md mx-auto lg:max-w-none rounded-3xl overflow-hidden shadow-xl">
               <img
                 src={productImage}
-                alt="Billies baby-safe biltong sticks"
+                alt="baby-biltong-R-Us baby-safe biltong sticks"
                 className="w-full h-full object-cover"
                 data-testid="img-hero-product"
               />
